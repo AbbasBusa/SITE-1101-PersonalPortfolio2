@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000">
+  <defs>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#263541" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="#111923"/>
+  <rect width="1600" height="1000" fill="url(#grid)"/>
+  <path d="M70 90h100M70 90v100M1530 90h-100M1530 90v100M70 910h100M70 910v-100M1530 910h-100M1530 910v-100" fill="none" stroke="#54D6C8" stroke-width="3"/>
+  <path d="M800 250v500M550 500h500" stroke="#263541" stroke-width="3"/>
+  <circle cx="800" cy="500" r="125" fill="none" stroke="#54D6C8" stroke-width="3" stroke-dasharray="8 16" opacity=".8"/>
+  <circle cx="800" cy="500" r="7" fill="#F0B45A"/>
+  <text x="800" y="830" fill="#54D6C8" font-family="monospace" font-size="36" letter-spacing="7" text-anchor="middle">PROJECT 1</text>
+  <text x="800" y="880" fill="#9AAAB8" font-family="monospace" font-size="22" letter-spacing="5" text-anchor="middle">COVER IMAGE PLACEHOLDER</text>
+</svg>

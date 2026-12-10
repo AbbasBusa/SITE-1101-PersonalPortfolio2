@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#263541" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="900" fill="#111923"/>
+  <rect width="1200" height="900" fill="url(#grid)"/>
+  <path d="M55 70h85M55 70v85M1145 70h-85M1145 70v85M55 830h85M55 830v-85M1145 830h-85M1145 830v-85" fill="none" stroke="#54D6C8" stroke-width="3"/>
+  <path d="M600 240v390M405 435h390M475 310l250 250M725 310 475 560" stroke="#263541" stroke-width="9"/>
+  <circle cx="600" cy="435" r="125" fill="none" stroke="#54D6C8" stroke-width="4"/>
+  <circle cx="600" cy="435" r="12" fill="#F0B45A"/>
+  <text x="600" y="730" fill="#54D6C8" font-family="monospace" font-size="29" letter-spacing="6" text-anchor="middle">ROBOTICS</text>
+  <text x="600" y="775" fill="#9AAAB8" font-family="monospace" font-size="19" letter-spacing="4" text-anchor="middle">BUILD IMAGE PLACEHOLDER</text>
+</svg>
