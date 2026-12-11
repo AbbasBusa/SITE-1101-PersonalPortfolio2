@@ -205,6 +205,11 @@ p {
 }
 
 .site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
   width: min(var(--content-width), calc(100% - 2.5rem));
   margin-inline: auto;
   padding-block: 1.25rem;
@@ -221,6 +226,28 @@ p {
 
 .site-footer span {
   color: var(--color-accent-secondary);
+}
+
+.site-footer__github {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+.site-footer__github:hover {
+  color: var(--color-text);
+}
+
+.site-footer__github svg {
+  display: block;
+  width: 1.25rem;
+  height: 1.25rem;
 }
 
 .home-hero {
