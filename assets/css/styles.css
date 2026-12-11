@@ -234,24 +234,68 @@ p {
 }
 
 .home-hero__copy h1 {
-  margin-bottom: 1.5rem;
+  max-width: none;
+  margin-bottom: 1rem;
+  font-size: clamp(3.2rem, 9vw, 6.25rem);
+  line-height: 1;
+  letter-spacing: -0.065em;
 }
 
-.home-hero__copy > .placeholder-copy {
+.home-hero__role {
+  margin-bottom: 1rem;
+  color: var(--color-text);
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+.home-hero__interest {
   max-width: 34rem;
   margin-bottom: 1.5rem;
-  font-size: clamp(1.05rem, 2vw, 1.2rem);
+  color: var(--color-muted);
+  font-size: clamp(1rem, 1.8vw, 1.15rem);
 }
 
 .home-portrait {
+  position: relative;
+  isolation: isolate;
   width: min(100%, 27rem);
   justify-self: center;
+  padding: 0.65rem;
+  border: 1px solid var(--color-border);
+  background-color: rgba(17, 25, 35, 0.72);
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.24);
+}
+
+.home-portrait::before,
+.home-portrait::after {
+  position: absolute;
+  z-index: 1;
+  width: 2.5rem;
+  height: 2.5rem;
+  content: "";
+  pointer-events: none;
+}
+
+.home-portrait::before {
+  top: 0;
+  left: 0;
+  border-top: 2px solid var(--color-accent);
+  border-left: 2px solid var(--color-accent);
+}
+
+.home-portrait::after {
+  right: 0;
+  bottom: 0;
+  border-right: 2px solid var(--color-accent-secondary);
+  border-bottom: 2px solid var(--color-accent-secondary);
 }
 
 .home-portrait__image {
   width: 100%;
-  aspect-ratio: 4 / 5;
-  border: 1px solid var(--color-border);
+  height: auto;
+  aspect-ratio: 3 / 4;
+  border: 1px solid rgba(38, 53, 65, 0.9);
   background-color: var(--color-surface);
   object-fit: cover;
 }
