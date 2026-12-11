@@ -333,6 +333,26 @@ p {
   color: var(--color-accent);
 }
 
+.about-list {
+  margin: 0;
+  padding-left: 1.35rem;
+  color: var(--color-muted);
+}
+
+.about-list li {
+  padding-left: 0.35rem;
+}
+
+.about-list li + li {
+  margin-top: 0.4rem;
+}
+
+.about-list li::marker {
+  color: var(--color-accent-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+}
+
 .notebook-section > :last-child {
   margin-bottom: 0;
 }
