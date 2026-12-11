@@ -544,6 +544,20 @@ p {
   object-fit: cover;
 }
 
+.project-page--project-one .gallery-figure--portrait {
+  width: min(100%, 22rem);
+  justify-self: center;
+}
+
+.project-page--project-one .gallery-figure--portrait img {
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+}
+
+.project-page--project-one .gallery-figure--contain img {
+  object-fit: contain;
+}
+
 .project-reflection {
   max-width: 54rem;
   margin-top: clamp(2.5rem, 6vw, 4rem);
@@ -698,6 +712,19 @@ p {
 
   .project-gallery {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 44rem) {
+  .project-page--project-one .project-gallery {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 64rem) {
+  .project-page--project-one .project-gallery {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    align-items: center;
   }
 }
 
